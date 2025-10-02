@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cookie Modal -> Fullscreen Video</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Modal cookie -->
+  <div id="cookieModal" class="modal">
+    <div class="modal-card">
+      <h2 class="modal-title">Cookies and user-generated content</h2>
+      <p class="modal-text">
+        This website uses cookies to offer you the most relevant information and better
+        understand how you use this website. Please accept cookies for optimal performance.
+      </p>
+
+      <div class="modal-actions">
+        <button id="acceptBtn" class="btn solid">Accept</button>
+        <button id="declineBtn" class="btn outline">Decline</button>
+      </div>
+
+      <a href="#" id="privacyLink" class="privacy">Privacy policy</a>
+    </div>
+  </div>
+
+  <!-- Fullscreen video container (hidden until activated) -->
+  <div id="videoContainer" class="video-container" aria-hidden="true">
+    <!-- flash overlay to create white/black blink -->
+    <div id="flash" class="flash-overlay"></div>
+
+    <video id="scareVideo" class="scare-video" preload="auto" playsinline>
+      <!-- Replace with your video file or URL -->
+      <source src="video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
